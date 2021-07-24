@@ -1,4 +1,9 @@
 # Domain DNS
+
+## Navigation
+* [get](#get)
+* [update](#update)
+
 Initiate the client:
 ```php
 <?php
