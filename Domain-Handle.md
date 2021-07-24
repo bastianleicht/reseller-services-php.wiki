@@ -1,4 +1,8 @@
-# Domain Handle
+## Navigation
+* [get](#get)
+* [create](#create)
+* [delete](#delete)
+
 Initiate the client:
 ```php
 <?php
