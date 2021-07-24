@@ -1,5 +1,3 @@
-# Domain
-
 ## Navigation
  * [getPricelist](#getpricelist)
  * [getPrice](#getprice)
