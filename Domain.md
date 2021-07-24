@@ -2,7 +2,7 @@
 
 ## Navigation
 [repo-wiki]: https://github.com/bastianleicht/reseller-services-php/wiki/Domain
- * [getPricelist]([repo-wiki]#getpricelist)
+ * [getPricelist](#getpricelist)
  * [getPrice]([repo-wiki]#getprice)
  * [check]([repo-wiki]#check)
  * [getDomain]([repo-wiki]#getdomain)
