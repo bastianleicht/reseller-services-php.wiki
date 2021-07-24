@@ -1,18 +1,16 @@
 # Domain
 
 ## Navigation
-[repo-wiki]: https://github.com/bastianleicht/reseller-services-php/wiki/Domain
  * [getPricelist](#getpricelist)
- * [getPrice]([repo-wiki]#getprice)
- * [check]([repo-wiki]#check)
- * [getDomain]([repo-wiki]#getdomain)
- * [getAuthcode]([repo-wiki]#getauthcode)
- * [register]([repo-wiki]#register)
- * [transfer]([repo-wiki]#transfer)
- * [update]([repo-wiki]#update)
- * [delete]([reop-wiki]#delete)
- * [undelete]([repo-wiki]#undelete)
-
+ * [getPrice](#getprice)
+ * [check](#check)
+ * [getDomain](#getdomain)
+ * [getAuthcode](#getauthcode)
+ * [register](#register)
+ * [transfer](#transfer)
+ * [update](#update)
+ * [delete](#delete)
+ * [undelete](#undelete)
 
 Initiate the client:
 ```php
