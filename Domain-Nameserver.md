@@ -1,4 +1,7 @@
-# Domain Nameserver
+## Navigation
+* [create](#create)
+* [delete](#delete)
+
 Initiate the client:
 ```php
 <?php
