@@ -1,5 +1,3 @@
-# Domain DNS
-
 ## Navigation
 * [get](#get)
 * [update](#update)
