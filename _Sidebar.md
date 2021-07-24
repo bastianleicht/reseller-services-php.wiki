@@ -8,6 +8,6 @@
     * [Backup](https://github.com/bastianleicht/reseller-services-php/wiki/VirtualServer-Backup)
     * [Jobs](https://github.com/bastianleicht/reseller-services-php/wiki/VirtualServer-Job)
  * [License]()
-    * [Plesk]()
+    * [Plesk](https://github.com/bastianleicht/reseller-services-php/wiki/Plesk)
  * [Payment](https://github.com/bastianleicht/reseller-services-php/wiki/Payment)
  * [Accounting]()
